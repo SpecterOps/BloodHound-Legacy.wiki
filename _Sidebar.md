@@ -15,15 +15,15 @@
 **Using the Interface**
 ---
 
-1. Intro and overview
-2. Users
-3. Computers
-4. Groups
-5. Pathfinding
+1. [Intro and overview](https://github.com/adaptivethreat/Bloodhound/wiki/Intro-and-Overview)
+2. [Users](https://github.com/adaptivethreat/Bloodhound/wiki/Users)
+3. [Computers](https://github.com/adaptivethreat/Bloodhound/wiki/Computers)
+4. [Groups](https://github.com/adaptivethreat/Bloodhound/wiki/Groups)
+5. [Pathfinding](https://github.com/adaptivethreat/Bloodhound/wiki/Pathfinding)
 
 **Advanced**
 ---
 
-1. Cypher query language
-2. BloodHound graph design
-3. neo4j REST API
+1. [Cypher query language](https://github.com/adaptivethreat/Bloodhound/wiki/Cypher-Query-Language)
+2. [BloodHound graph design](https://github.com/adaptivethreat/Bloodhound/wiki/BloodHound-Graph-Design)
+3. [neo4j REST API](https://github.com/adaptivethreat/Bloodhound/wiki/neo4j-REST-API)
