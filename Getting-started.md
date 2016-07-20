@@ -1,5 +1,8 @@
 Getting started with the BloodHound interface takes three steps, depending on your operating system. We've included an example database for you to play with when learning the interface. When you're ready to get data from your own environment, go to Data Ingestion.
 
+***
+
+
 **Windows**
 
 1. Download and install [neo4j community edition](https://neo4j.com/download/).
@@ -9,6 +12,9 @@ Getting started with the BloodHound interface takes three steps, depending on yo
 
 3. Build BloodHound or simply run BloodHound.exe
 
+***
+
+
 **Linux**
 
 1. Download and install [neo4j community edition](https://neo4j.com/download/).
@@ -17,6 +23,9 @@ Getting started with the BloodHound interface takes three steps, depending on yo
     `wald0@kali:~/Tools# git clone https://github.com/adaptivethreat/Bloodhound`
 
 3. Build BloodHound or simply run BloodHound
+
+***
+
 
 **OSX**
 
