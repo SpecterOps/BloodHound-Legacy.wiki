@@ -1,4 +1,4 @@
-Getting started with the BloodHound interface takes three steps, depending on your operating system. We've included an example database for you to play with when learning the interface. When you're ready to get data from your own environment, go to Data Ingestion.
+Getting started with the BloodHound interface takes four steps, depending on your operating system. We've included an example database for you to play with when learning the interface. When you're ready to get data from your own environment, go to Data Ingestion.
 
 ***
 
@@ -10,7 +10,8 @@ Getting started with the BloodHound interface takes three steps, depending on yo
 
     `C:\BloodHound>git clone https://github.com/adaptivethreat/Bloodhound`
 
-3. Build BloodHound or simply run BloodHound.exe
+3. Start the neo4j server, pointing neo4j to the provided sampled graph database.
+4. Build BloodHound or simply run BloodHound.exe
 
 ***
 
@@ -22,7 +23,8 @@ Getting started with the BloodHound interface takes three steps, depending on yo
 
     `wald0@kali:~/Tools# git clone https://github.com/adaptivethreat/Bloodhound`
 
-3. Build BloodHound or simply run BloodHound
+3. Start the neo4j server, pointing neo4j to the provided sampled graph database.
+4. Build BloodHound or simply run BloodHound
 
 ***
 
@@ -34,4 +36,5 @@ Getting started with the BloodHound interface takes three steps, depending on yo
 
     `wald0s-MacBook-Pro:Tools wald0$ git clone https://github.com/adaptivethreat/Bloodhound`
 
-3. Build BloodHound or simply run BloodHound
+3. Start the neo4j server, pointing neo4j to the provided sampled graph database.
+4. Build BloodHound or simply run BloodHound
