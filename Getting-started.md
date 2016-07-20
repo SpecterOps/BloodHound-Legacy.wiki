@@ -6,6 +6,7 @@ Getting started with the BloodHound interface takes three steps:
 2. Clone the BloodHound GitHub repo.
 
 `C:\BloodHound>git clone https://github.com/adaptivethreat/Bloodhound`
+
 3. Build BloodHound or simply run BloodHound.exe
 
 **Linux**
@@ -14,6 +15,7 @@ Getting started with the BloodHound interface takes three steps:
 2. Clone the BloodHound GitHub repo.
 
 `wald0@kali:~/Tools# git clone https://github.com/adaptivethreat/Bloodhound`
+
 3. Build BloodHound or simply run BloodHound
 
 **OSX**
@@ -22,4 +24,5 @@ Getting started with the BloodHound interface takes three steps:
 2. Clone the BloodHound GitHub repo.
 
 `wald0s-MacBook-Pro-2:Tools wald0$ git clone https://github.com/adaptivethreat/Bloodhound`
+
 3. Build BloodHound or simply run BloodHound
