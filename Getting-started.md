@@ -5,7 +5,7 @@ Getting started with the BloodHound interface takes three steps:
 1. Download and install [neo4j community edition](https://neo4j.com/download/).
 2. Clone the BloodHound GitHub repo.
 
-`C:\BloodHound>git clone https://github.com/adaptivethreat/Bloodhound`
+    `C:\BloodHound>git clone https://github.com/adaptivethreat/Bloodhound`
 
 3. Build BloodHound or simply run BloodHound.exe
 
@@ -14,7 +14,7 @@ Getting started with the BloodHound interface takes three steps:
 1. Download and install [neo4j community edition](https://neo4j.com/download/).
 2. Clone the BloodHound GitHub repo.
 
-`wald0@kali:~/Tools# git clone https://github.com/adaptivethreat/Bloodhound`
+    `wald0@kali:~/Tools# git clone https://github.com/adaptivethreat/Bloodhound`
 
 3. Build BloodHound or simply run BloodHound
 
@@ -23,6 +23,6 @@ Getting started with the BloodHound interface takes three steps:
 1. Download and install [neo4j community edition](https://neo4j.com/download/).
 2. Clone the BloodHound GitHub repo.
 
-`wald0s-MacBook-Pro-2:Tools wald0$ git clone https://github.com/adaptivethreat/Bloodhound`
+    `wald0s-MacBook-Pro:Tools wald0$ git clone https://github.com/adaptivethreat/Bloodhound`
 
 3. Build BloodHound or simply run BloodHound
