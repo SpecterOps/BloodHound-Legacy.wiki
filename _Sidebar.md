@@ -7,7 +7,7 @@
 **Data Collection**
 ---
 
-1. [Intro](http://github.com)
+1. [Intro](https://github.com/adaptivethreat/Bloodhound/wiki/Getting-started)
 2. The PowerShell ingestor
 3. CSV ingestion
 4. Ingestion with other tools
