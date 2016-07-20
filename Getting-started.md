@@ -15,6 +15,7 @@ Getting started with the BloodHound interface takes three steps:
 3. Build BloodHound or simply run BloodHound
 
 **OSX**
+
 1. Download and install [neo4j community edition](https://neo4j.com/download/).
 2. Clone the BloodHound GitHub repo.
     wald0s-MacBook-Pro-2:Tools wald0$ git clone https://github.com/adaptivethreat/Bloodhound
