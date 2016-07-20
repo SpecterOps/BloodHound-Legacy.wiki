@@ -10,7 +10,7 @@
 1. [Intro](https://github.com/adaptivethreat/Bloodhound/wiki/Getting-started)
 2. [PowerShell ingestor](https://github.com/adaptivethreat/Bloodhound/wiki/PowerShell-Ingestor)
 3. [CSV ingestion](https://github.com/adaptivethreat/Bloodhound/wiki/CSV-Ingestion)
-4. Ingestion with other tools
+4. [Ingestion with Other Tools](https://github.com/adaptivethreat/Bloodhound/wiki/Ingestion-with-Other-Tools)
 
 **Using the Interface**
 ---
