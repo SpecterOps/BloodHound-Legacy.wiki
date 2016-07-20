@@ -1,4 +1,4 @@
-Getting started with the BloodHound interface takes three steps:
+Getting started with the BloodHound interface takes three steps, depending on your operating system. We've included an example database for you to play with when learning the interface. When you're ready to get data from your own environment, go to Data Ingestion.
 
 **Windows**
 
