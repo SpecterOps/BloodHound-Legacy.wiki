@@ -10,18 +10,18 @@ Getting started with BloodHound requires three steps:
 
 **Windows**
 
-1. Step 1
+1. Download and install [neo4j community edition](https://neo4j.com/download/).
 2. Step 2
 3. Step 3
 
 **OSX**
 
-1. Step 1
+1. Download and install [neo4j community edition](https://neo4j.com/download/).
 2. Step 2
 3. Step 3
 
 **Linux**
 
-1. Step 1
+1. Download and install [neo4j community edition](https://neo4j.com/download/).
 2. Step 2
 3. Step 3
