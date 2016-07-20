@@ -2,7 +2,7 @@
 ---
 
 1. [Home](https://github.com/adaptivethreat/Bloodhound/wiki)
-2. Getting started
+2. [Getting started](https://github.com/adaptivethreat/Bloodhound/wiki/Getting-started)
 
 **Data Collection**
 ---
