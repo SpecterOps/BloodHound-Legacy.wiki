@@ -3,6 +3,7 @@
 
 1. [Home](https://github.com/adaptivethreat/Bloodhound/wiki)
 2. [Getting started](https://github.com/adaptivethreat/Bloodhound/wiki/Getting-started)
+3. [Building BloodHound from source](https://github.com/adaptivethreat/Bloodhound/wiki/Building-BloodHound-from-source)
 
 **Data Collection**
 ---
