@@ -28,3 +28,4 @@
 1. [Cypher query language](https://github.com/adaptivethreat/Bloodhound/wiki/Cypher-Query-Language)
 2. [BloodHound graph design](https://github.com/adaptivethreat/Bloodhound/wiki/BloodHound-Graph-Design)
 3. [neo4j REST API](https://github.com/adaptivethreat/Bloodhound/wiki/neo4j-REST-API)
+4. [BloodHound CSV format](https://github.com/adaptivethreat/Bloodhound/wiki/BloodHound-CSV-Format)
