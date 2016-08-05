@@ -1,6 +1,6 @@
 #Data Collection Intro
 
-Data collection is made simple with the custom PowerShell ingestor. The ingestor is located in the BloodHound repo at /src/PowerShell/BloodHound.ps1.
+BloodHound requires data from an Active Directory environment in order to function. Data collection is made simple with the custom PowerShell ingestor. The ingestor is located in the BloodHound repo at /src/PowerShell/BloodHound.ps1.
 
 **PowerShell execution policy**
 
