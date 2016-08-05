@@ -1,6 +1,12 @@
 #Data Collection Intro
 
-BloodHound requires data from an Active Directory environment in order to function. Data collection is made simple with the custom PowerShell ingestor. The ingestor is located in the BloodHound repo at /src/PowerShell/BloodHound.ps1.
+BloodHound requires three sets of information from an Active Directory environment in order to function:
+
+1. Who is logged on where?
+2. Who has admin rights where?
+3. What users and groups belong to what groups?
+
+In most instances, collecting this information *does not require Administrator privileges*, and *does not require executing code on remote systems*. The PowerShell ingestor, based on [PowerView](https://github.com/PowerShellMafia/PowerSploit/blob/master/Recon/PowerView.ps1), makes data collection fast and simple. The ingestor is located in the BloodHound repo at /src/PowerShell/BloodHound.ps1.
 
 **PowerShell execution policy**
 
