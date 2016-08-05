@@ -8,7 +8,7 @@
 **Data Collection**
 ---
 
-1. [Intro](https://github.com/adaptivethreat/Bloodhound/wiki/Getting-started)
+1. [Intro](https://github.com/adaptivethreat/Bloodhound/wiki/Data-Collection-Intro)
 2. [PowerShell ingestor](https://github.com/adaptivethreat/Bloodhound/wiki/PowerShell-Ingestor)
 3. [CSV ingestion](https://github.com/adaptivethreat/Bloodhound/wiki/CSV-Ingestion)
 4. [Ingestion with Other Tools](https://github.com/adaptivethreat/Bloodhound/wiki/Ingestion-with-Other-Tools)
@@ -16,7 +16,7 @@
 **Using the Interface**
 ---
 
-1. [Intro and overview](https://github.com/adaptivethreat/Bloodhound/wiki/Intro-and-Overview)
+1. [Intro](https://github.com/adaptivethreat/Bloodhound/wiki/Interface-Intro)
 2. [Users](https://github.com/adaptivethreat/Bloodhound/wiki/Users)
 3. [Computers](https://github.com/adaptivethreat/Bloodhound/wiki/Computers)
 4. [Groups](https://github.com/adaptivethreat/Bloodhound/wiki/Groups)
