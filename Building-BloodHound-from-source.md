@@ -13,6 +13,8 @@
 
     `npm run build`
 
+***
+
 **Linux**
 
 1. [Install npm.](https://github.com/npm/npm#super-easy-install)
@@ -25,6 +27,8 @@
 4. Build BloodHound with 'npm run build'
 
     `npm run build`
+
+***
 
 **OSX**
 
