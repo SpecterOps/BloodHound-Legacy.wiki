@@ -6,7 +6,7 @@ BloodHound requires three sets of information from an Active Directory environme
 2. Who has admin rights where?
 3. What users and groups belong to what groups?
 
-In most instances, collecting this information *does not require Administrator privileges*, and *does not require executing code on remote systems*. The PowerShell ingestor, based on [PowerView](https://github.com/PowerShellMafia/PowerSploit/blob/master/Recon/PowerView.ps1), makes data collection fast and simple. The ingestor is located in the BloodHound repo at /src/PowerShell/BloodHound.ps1.
+In most instances, collecting this information **does not require Administrator privileges**, and **does not require executing code on remote systems**. The PowerShell ingestor, based on [PowerView](https://github.com/PowerShellMafia/PowerSploit/blob/master/Recon/PowerView.ps1), makes data collection fast and simple. The ingestor is located in the BloodHound repo at /src/PowerShell/BloodHound.ps1.
 
 **PowerShell execution policy**
 
