@@ -11,7 +11,7 @@ Getting started with BloodHound is very simple. Once complete, head over to the 
     `git clone https://github.com/adaptivethreat/Bloodhound`
 
 3. Start the neo4j server, pointing neo4j to the provided sample graph database.
-4. Run BloodHound.exe or [build from source}(https://github.com/adaptivethreat/Bloodhound/wiki/Building-BloodHound-from-source).
+4. Run BloodHound.exe or [build BloodHound from source](https://github.com/adaptivethreat/Bloodhound/wiki/Building-BloodHound-from-source).
 5. Authenticate to the provided sample graph database at http://localhost:7474. The username is "neo4j", and the password is "BloodHound".
 
 ***
@@ -25,7 +25,7 @@ Getting started with BloodHound is very simple. Once complete, head over to the 
     `git clone https://github.com/adaptivethreat/Bloodhound`
 
 3. Start the neo4j server, pointing neo4j to the provided sample graph database.
-4. Run BloodHound or build BloodHound from source.
+4. Run BloodHound or [build BloodHound from source](https://github.com/adaptivethreat/Bloodhound/wiki/Building-BloodHound-from-source).
 
     `./BloodHound`
 
@@ -42,5 +42,5 @@ Getting started with BloodHound is very simple. Once complete, head over to the 
     `git clone https://github.com/adaptivethreat/Bloodhound`
 
 3. Start the neo4j server, pointing neo4j to the provided sample graph database.
-4. Double click on the BloodHound app, or build BloodHound from source.
+4. Double click on the BloodHound app, or [build BloodHound from source](https://github.com/adaptivethreat/Bloodhound/wiki/Building-BloodHound-from-source).
 5. Authenticate to the provided sample graph database at http://localhost:7474. The username is "neo4j", and the password is "BloodHound".
