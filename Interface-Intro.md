@@ -22,11 +22,11 @@ Upon successful logon, BloodHound will draw any group(s) with the "Domain Admins
 
 Above, the BloodHound interface is split into 5 parts:
 
-1. [Menu and search bar](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#menu-and-search-bar)
-2. [Graph drawing area](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#graph-drawing-area)
-3. [Settings](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#settings)
-4. [Zoom in/out and reset](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#zoom-inout-and-reset)
-5. [Raw cypher query](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#raw-cypher-query)
+1. [Menu and search bar](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#1-menu-and-search-bar)
+2. [Graph drawing area](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#2-graph-drawing-area)
+3. [Settings](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#3-settings)
+4. [Zoom in/out and reset](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#4-zoom-inout-and-reset)
+5. [Raw cypher query](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#5-raw-cypher-query)
 
 #1. Menu and search bar
 
