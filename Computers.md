@@ -1,1 +1,1 @@
-## Computers
+![BloodHound Computer Node Tab](http://i.imgur.com/oVExmdL.png)
