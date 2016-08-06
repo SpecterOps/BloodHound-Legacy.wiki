@@ -15,3 +15,11 @@ PowerShell by default will not allow execution of PowerShell scripts; however, b
     PS C:\> PowerShell -Exec Bypass
 
 For more options, see [this great blog post](https://blog.netspi.com/15-ways-to-bypass-the-powershell-execution-policy/) from NetSPI on 15 different ways to bypass PowerShell execution policy.
+
+**Data Ingestion**
+
+We currently have two methods of ingesting data into BloodHound:
+
+[The PowerShell ingestor](https://github.com/adaptivethreat/Bloodhound/wiki/PowerShell-Ingestor)
+
+[CSV ingestion via the BloodHound interface](https://github.com/adaptivethreat/Bloodhound/wiki/CSV-Ingestion)
