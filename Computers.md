@@ -1,13 +1,19 @@
-Clicking on a group node will populate the **Node Info** tab with information about that user:
+Clicking on a computer node will populate the **Node Info** tab with information about that computer:
 
-![BloodHound Computer Node Tab](http://i.imgur.com/oVExmdL.png)
+![BloodHound Computer Node Tab](http://i.imgur.com/vhzb6RB.png)
 
--**Direct Members**: These are the users and groups that are explicitly added to this group. This is the information you would see when typing `net group groupname /domain`
+-**Node**: This is the name of the node, and is in fully qualified format.
 
--**Unrolled Members**: These are all of the effective group memberships for the group. This is the equivalent of running `Get-NetGroup -GroupName groupame -Recurse`
+-**OS**: The OS for the computer. This information is not currently gathered by the ingestor.
 
--**Direct Admin To**: These are the computers where the group itself is added explicitly as a local administrator on a system.
+-**Allows Unconstrained Delegation**: Whether the computer allows unconstrained delegation. This information is not currently gathered by the ingestor.
 
--**Derivative Admin To**: These are the computers the effective members of the group can gain administrator rights to by impersonating a user currently using a computer the user has administrator privileges to, regardless of how deep this chaining goes.
+-**Explicit Admins**: These are the explicit users and groups that have local administrator rights on the system. This is the equivalent of running `net localgroup administrators` on the host.
 
--**Sessions**: These are all the computers the ingestor identified the effective users of the group as logged onto during collection.
+-**Unrolled Admins**: These are all of the effective groups and users that have administrator rights on the system. This is the equivalent of running `Get-NetLocalGroup -ComputerName computername -Recurse`
+
+-**First Degree Group Membership**: These are the groups that the computer belongs to.
+
+-**Unrolled Group Memberships**: These are all of the effective group memberships the computer has.
+
+-**Sessions**: These are the user sessions on the computer the ingestor identified during data collection.
