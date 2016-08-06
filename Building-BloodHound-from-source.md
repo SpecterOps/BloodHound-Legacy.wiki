@@ -1,6 +1,4 @@
-## Building BloodHound from source
-
-**Windows**
+#Windows
 
 1. [Install npm.](https://github.com/npm/npm#super-easy-install)
 2. Clone the BloodHound GitHub repo.
@@ -15,7 +13,7 @@
 
 ***
 
-**Linux**
+#Linux
 
 1. [Install npm.](https://github.com/npm/npm#super-easy-install)
 2. Clone the BloodHound GitHub repo.
@@ -30,7 +28,7 @@
 
 ***
 
-**OSX**
+#OSX
 
 1. [Install npm.](https://github.com/npm/npm#super-easy-install)
 2. Clone the BloodHound GitHub repo.
