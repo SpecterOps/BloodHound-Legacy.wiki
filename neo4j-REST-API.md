@@ -1,1 +1,1 @@
-## neo4j REST API
+More information will be available here soon. Until then, please see the [official neo4j documentation](http://neo4j.com/docs/rest-docs/current/).
