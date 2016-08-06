@@ -1,4 +1,4 @@
-Clicking on a group node will populate the **Node Info** tab with information about that user:
+Clicking on a group node will populate the **Node Info** tab with information about that group:
 
 ![BloodHound Computer Node Tab](http://i.imgur.com/oVExmdL.png)
 
