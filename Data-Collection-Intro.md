@@ -8,6 +8,8 @@ BloodHound requires three sets of information from an Active Directory environme
 
 In most instances, collecting this information **does not require Administrator privileges**, and **does not require executing code on remote systems**. The PowerShell ingestor, based on [PowerView](https://github.com/PowerShellMafia/PowerSploit/blob/master/Recon/PowerView.ps1), makes data collection fast and simple. The ingestor is located in the BloodHound repo at /src/PowerShell/BloodHound.ps1.
 
+***
+
 **PowerShell execution policy**
 
 PowerShell by default will not allow execution of PowerShell scripts; however, bypassing this restriction is very simple in most instances. Typically you will be able to enter a PowerShell runspace without this restriction by running:
@@ -15,6 +17,8 @@ PowerShell by default will not allow execution of PowerShell scripts; however, b
     PS C:\> PowerShell -Exec Bypass
 
 For more options, see [this great blog post](https://blog.netspi.com/15-ways-to-bypass-the-powershell-execution-policy/) from NetSPI on 15 different ways to bypass PowerShell execution policy.
+
+***
 
 **Data Ingestion**
 
