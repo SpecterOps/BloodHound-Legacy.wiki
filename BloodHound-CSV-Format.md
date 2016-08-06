@@ -1,5 +1,3 @@
-## BloodHound CSV Format
-
 If the results from **Get-BloodHoundData** are exported to CSV files with **Export-BloodHoundCSV**, the custom PSObjects returned are correlated and four separate CSV file types/formats are written to disk.
 
 ### user_sessions.csv
