@@ -7,9 +7,9 @@
 3. From the root BloodHound directory, run 'npm install'
 
     `npm install`
-4. Build BloodHound with 'npm run build'
+4. Build BloodHound with 'npm run winbuild'
 
-    `npm run build`
+    `npm run winbuild`
 
 ***
 
@@ -22,9 +22,9 @@
 3. From the root BloodHound directory, run 'npm install'
 
     `npm install`
-4. Build BloodHound with 'npm run build'
+4. Build BloodHound with 'npm run linuxbuild'
 
-    `npm run build`
+    `npm run linuxbuild`
 
 ***
 
@@ -37,6 +37,6 @@
 3. From the root BloodHound directory, run 'npm install'
 
     `npm install`
-4. Build BloodHound with 'npm run build'
+4. Build BloodHound with 'npm run macbuild'
 
-    `npm run build`
+    `npm run macbuild`
