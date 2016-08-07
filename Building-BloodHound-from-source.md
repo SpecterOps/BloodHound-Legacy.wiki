@@ -1,6 +1,6 @@
 #Windows
 
-1. [Install npm.](https://github.com/npm/npm#super-easy-install)
+1. [Install NodeJS.](https://nodejs.org/en/download/)
 2. Install electron-packager
 
     `npm install -g electron-packager`
@@ -18,7 +18,7 @@
 
 #Linux
 
-1. [Install npm.](https://github.com/npm/npm#super-easy-install)
+1. [Install NodeJS.](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
 2. Install electron-packager
 
     `npm install -g electron-packager`
@@ -36,7 +36,7 @@
 
 #OSX
 
-1. [Install npm.](https://github.com/npm/npm#super-easy-install)
+1. [Install NodeJS.](https://nodejs.org/en/download/)
 2. Install electron-packager
 
     `npm install -g electron-packager`
