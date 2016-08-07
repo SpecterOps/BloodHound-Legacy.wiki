@@ -1,13 +1,16 @@
 #Windows
 
 1. [Install npm.](https://github.com/npm/npm#super-easy-install)
-2. Clone the BloodHound GitHub repo.
+2. Install electron-packager
+
+    `npm install -g electron-packager`
+3. Clone the BloodHound GitHub repo.
 
     `git clone https://github.com/adaptivethreat/Bloodhound`
-3. From the root BloodHound directory, run 'npm install'
+4. From the root BloodHound directory, run 'npm install'
 
     `npm install`
-4. Build BloodHound with 'npm run winbuild'
+5. Build BloodHound with 'npm run winbuild'
 
     `npm run winbuild`
 
@@ -16,13 +19,16 @@
 #Linux
 
 1. [Install npm.](https://github.com/npm/npm#super-easy-install)
-2. Clone the BloodHound GitHub repo.
+2. Install electron-packager
+
+    `npm install -g electron-packager`
+3. Clone the BloodHound GitHub repo.
 
     `git clone https://github.com/adaptivethreat/Bloodhound`
-3. From the root BloodHound directory, run 'npm install'
+4. From the root BloodHound directory, run 'npm install'
 
     `npm install`
-4. Build BloodHound with 'npm run linuxbuild'
+5. Build BloodHound with 'npm run linuxbuild'
 
     `npm run linuxbuild`
 
@@ -31,12 +37,15 @@
 #OSX
 
 1. [Install npm.](https://github.com/npm/npm#super-easy-install)
-2. Clone the BloodHound GitHub repo.
+2. Install electron-packager
+
+    `npm install -g electron-packager`
+3. Clone the BloodHound GitHub repo.
 
     `git clone https://github.com/adaptivethreat/Bloodhound`
-3. From the root BloodHound directory, run 'npm install'
+4. From the root BloodHound directory, run 'npm install'
 
     `npm install`
-4. Build BloodHound with 'npm run macbuild'
+5. Build BloodHound with 'npm run macbuild'
 
     `npm run macbuild`
