@@ -52,6 +52,8 @@ This is the area where BloodHound will draw nodes and edges. Hitting **ctrl** wi
 2. Export Graph - BloodHound can export the currently drawn graph to JSON format, or as a a PNG.
 3. Import Graph - BloodHound will draw an imported graph in JSON format.
 4. Upload Data - BloodHound will automatically detect and then ingest CSV formatted data. For more information on this, see [CSV ingestion](https://github.com/adaptivethreat/Bloodhound/wiki/CSV-Ingestion).
+5. Change Layout Type - Toggle between hierarchical (dagre) and force directed graph layouts.
+6. Settings - Alter node collapse behavior, and switch between low detail mode.
 
 #4. Zoom in/out and reset
 
