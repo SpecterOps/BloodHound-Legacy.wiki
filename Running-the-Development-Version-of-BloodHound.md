@@ -1,6 +1,6 @@
 #All Platforms
 
-1. [Install npm.](https://github.com/npm/npm#super-easy-install)
+1. [Install Node.js.](https://nodejs.org/en/)
 
 2. Clone the BloodHound GitHub repo.
 
