@@ -10,4 +10,4 @@ BloodHound is developed by [@_wald0](https://www.twitter.com/_wald0), [@CptJesus
 
 # Acknowledgements and thanks
 
-The authors wish to thank Emmanuel Gras and Lucas Bouillout for their work on the [Active Directory Control Paths](https://github.com/ANSSI-FR/AD-control-paths) project, which serves as a continuing inspiration for BloodHound.
+The authors wish to thank Emmanuel Gras and Lucas Bouillot for their work on the [Active Directory Control Paths](https://github.com/ANSSI-FR/AD-control-paths) project, which serves as a continuing inspiration for BloodHound.
