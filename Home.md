@@ -7,3 +7,7 @@ BloodHound uses graph theory to reveal the hidden and often unintended relations
 BloodHound is developed by [@_wald0](https://www.twitter.com/_wald0), [@CptJesus](https://twitter.com/CptJesus), and [@harmj0y](https://twitter.com/harmj0y).
 
 ![BloodHound White on Red Logo](http://i.imgur.com/Se3auHN.png)
+
+# Acknowledgements and thanks
+
+The authors wish to thank Emmanuel Gras and Lucas Bouillout for their work on the [Active Directory Control Paths](https://github.com/ANSSI-FR/AD-control-paths) project, which serves as a continuing inspiration for BloodHound.
