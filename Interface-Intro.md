@@ -8,7 +8,7 @@ When you first open BloodHound, you are greeted by the logon prompt:
 
 ![BloodHound logon prompt](http://i.imgur.com/QFH6wJH.png)
 
-The "Database URL" is the IP address and port where your neo4j database is running, and should be formatted as bolt://<ip>:7687/
+The "Database URL" is the IP address and port where your neo4j database is running, and should be formatted as bolt://ip:7687/
 
 The **DB Username** is the username for the neo4j database. The default username for a neo4j database is **neo4j**.
 
