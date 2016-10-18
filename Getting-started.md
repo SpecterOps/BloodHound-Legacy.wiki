@@ -15,7 +15,7 @@ Getting started with BloodHound is very simple. Once complete, head over to the 
 
 3. Start the neo4j server, pointing neo4j to the provided sample graph database.
 4. Run BloodHound.exe from the release found [here](https://github.com/adaptivethreat/BloodHound/releases) or [build BloodHound from source](https://github.com/adaptivethreat/Bloodhound/wiki/Building-BloodHound-from-source).
-5. Authenticate to the provided sample graph database at http://localhost:7474. The username is "neo4j", and the password is "BloodHound".
+5. Authenticate to the provided sample graph database at bolt://localhost:7687. The username is "neo4j", and the password is "BloodHound".
 
 You're now ready to get started with [data collection!](https://github.com/adaptivethreat/Bloodhound/wiki/Data-Collection-Intro)
 
@@ -37,7 +37,7 @@ You're now ready to get started with [data collection!](https://github.com/adapt
 
     `./BloodHound`
 
-5. Authenticate to the provided sample graph database at http://localhost:7474. The username is "neo4j", and the password is "BloodHound".
+5. Authenticate to the provided sample graph database at bolt://localhost:7687. The username is "neo4j", and the password is "BloodHound".
 
 You're now ready to get started with [data collection!](https://github.com/adaptivethreat/Bloodhound/wiki/Data-Collection-Intro)
 
@@ -56,6 +56,6 @@ You're now ready to get started with [data collection!](https://github.com/adapt
 
 3. Start the neo4j server, pointing neo4j to the provided sample graph database.
 4. Run the BloodHound App from the release found [here](https://github.com/adaptivethreat/BloodHound/releases) or [build BloodHound from source](https://github.com/adaptivethreat/Bloodhound/wiki/Building-BloodHound-from-source).
-5. Authenticate to the provided sample graph database at http://localhost:7474. The username is "neo4j", and the password is "BloodHound".
+5. Authenticate to the provided sample graph database at bolt://localhost:7687. The username is "neo4j", and the password is "BloodHound".
 
 You're now ready to get started with [data collection!](https://github.com/adaptivethreat/Bloodhound/wiki/Data-Collection-Intro)
