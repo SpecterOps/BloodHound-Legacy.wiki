@@ -42,7 +42,7 @@ The 'Queries' tab will show the pre-built queries we include with BloodHound, as
 
 #2. Graph drawing area
 
-This is the area where BloodHound will draw nodes and edges. Hitting **ctrl** will cycle though three options for displaying node labels: Default Threshold, Always Show, Never Show. You may click and hold a node to drag it to a different spot. You may also click a node, and BloodHound will populate the node info tab with information about that node.
+This is the area where BloodHound will draw nodes and edges. Hitting **ctrl** will cycle through three options for displaying node labels: Default Threshold, Always Show, Never Show. You may click and hold a node to drag it to a different spot. You may also click a node, and BloodHound will populate the node info tab with information about that node.
 
 #3. Settings
 
