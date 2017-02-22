@@ -28,7 +28,7 @@
     `git clone https://github.com/adaptivethreat/Bloodhound`
 4. From the root BloodHound directory, run 'npm install'
 
-    `sudo npm install`
+    `npm install`
 5. Build BloodHound with 'npm run linuxbuild'
 
     `npm run linuxbuild`
