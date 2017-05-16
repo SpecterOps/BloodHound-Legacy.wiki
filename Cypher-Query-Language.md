@@ -1,1 +1,1 @@
-This section will soon be expanded. For now, the best resource for learning Cypher is the [official neo4j documentation](https://neo4j.com/developer/cypher-query-language/).
+For a great resource on learning cypher, especially how it related to BloodHound, see Rohan's post, [BloodHound: Intro to Cypher](https://blog.cptjesus.com/posts/introtocypher).
