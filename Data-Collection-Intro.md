@@ -1,4 +1,4 @@
-#Data Collection Intro
+# Data Collection Intro
 
 BloodHound requires three sets of information from an Active Directory environment in order to function:
 
