@@ -1,8 +1,8 @@
-#Using the Interface
+# Using the Interface
 
 The BloodHound interface is designed to be intuitive and operationally focused. Because BloodHound is compiled as an Electron app, it is platform independent and runs on Windows, OSX, and Linux.
 
-#Authentication
+# Authentication
 
 When you first open BloodHound, you are greeted by the logon prompt:
 
@@ -14,7 +14,7 @@ The **DB Username** is the username for the neo4j database. The default username
 
 The **DB Password** is the password for the neo4j database. The default password for a neo4j database is **neo4j**. The password for the provided example database is **BloodHound**.
 
-#Overview
+# Overview
 
 Upon successful logon, BloodHound will draw any group(s) with the "Domain Admins" in their name, and show you the effective users that belong to the group(s):
 
@@ -28,7 +28,7 @@ Above, the BloodHound interface is split into 5 parts:
 4. [Zoom in/out and reset](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#4-zoom-inout-and-reset)
 5. [Raw cypher query](https://github.com/adaptivethreat/BloodHound/wiki/Interface-Intro#5-raw-cypher-query)
 
-#1. Menu and search bar
+# 1. Menu and search bar
 
 ![BloodHound Menu](http://i.imgur.com/m7ygv59.png)
 
@@ -40,11 +40,11 @@ The 'Node Info' tab will display information about a node that you click on in t
 
 The 'Queries' tab will show the pre-built queries we include with BloodHound, as well as additional queries you can build in yourself. More information about this will be available later.
 
-#2. Graph drawing area
+# 2. Graph drawing area
 
 This is the area where BloodHound will draw nodes and edges. Hitting **ctrl** will cycle through three options for displaying node labels: Default Threshold, Always Show, Never Show. You may click and hold a node to drag it to a different spot. You may also click a node, and BloodHound will populate the node info tab with information about that node.
 
-#3. Settings
+# 3. Settings
 
 ![Settings](http://i.imgur.com/ltb5p1k.png)
 
@@ -55,10 +55,10 @@ This is the area where BloodHound will draw nodes and edges. Hitting **ctrl** wi
 5. Change Layout Type - Toggle between hierarchical (dagre) and force directed graph layouts.
 6. Settings - Alter node collapse behavior, and switch between low detail mode.
 
-#4. Zoom in/out and reset
+# 4. Zoom in/out and reset
 
 The plus sign (*+*) will zoom in. The minus sign (*-*) will zoom out. The center icon will reset the graph to the default zoom.
 
-#5. Raw cypher query
+# 5. Raw cypher query
 
 BloodHound allows you to run custom cypher queries against the currently loaded neo4j database. For more information on this topic, see [Cypher query language](https://github.com/adaptivethreat/Bloodhound/wiki/Cypher-Query-Language).
