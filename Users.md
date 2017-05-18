@@ -1,6 +1,6 @@
 Clicking on a user node will populate the **Node Info** tab with information about that user:
 
-![BloodHound User Node Information](http://i.imgur.com/48mufLx.png)
+![BloodHound User Node Information](http://i.imgur.com/deqNrw5.png)
 
 # Node Info
 
