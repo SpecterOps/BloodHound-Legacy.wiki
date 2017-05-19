@@ -28,6 +28,14 @@ AccountName,AccountType,ComputerName
 "john@domain.local","user","computer2.domain.local"
 ```
 
+### acls.csv
+
+This file contains abusable ACEs against user and group objects in the domain.
+
+```
+"ObjectName","ObjectType","PrincipalName","PrincipalType","ActiveDirectoryRights","ACEType","AccessControlType","IsInherited"
+```
+
 ### trusts.csv
 
 This file preserves the information needed to specify the domain trusts that are reachable.
