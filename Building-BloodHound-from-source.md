@@ -1,4 +1,4 @@
-#Windows
+# Windows
 
 1. [Install NodeJS.](https://nodejs.org/en/download/)
 2. Install electron-packager
@@ -16,7 +16,7 @@
 
 ***
 
-#Linux
+# Linux
 
 1. [Install NodeJS.](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
 
@@ -35,7 +35,7 @@
 
 ***
 
-#OSX
+# OSX
 
 1. [Install NodeJS.](https://nodejs.org/en/download/)
 2. Install electron-packager
