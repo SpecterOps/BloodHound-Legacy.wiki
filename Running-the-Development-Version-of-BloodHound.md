@@ -1,4 +1,4 @@
-#All Platforms
+# All Platforms
 
 1. [Install Node.js.](https://nodejs.org/en/)
 
