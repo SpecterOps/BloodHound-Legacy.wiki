@@ -3,7 +3,7 @@ Getting started with BloodHound is very simple. Once complete, head over to the 
 ***
 
 
-#Windows
+# Windows
 
 1. Download and install [neo4j community edition](https://neo4j.com/download/).
 
@@ -22,7 +22,7 @@ You're now ready to get started with [data collection!](https://github.com/adapt
 ***
 
 
-#Linux
+# Linux
 
 1. Download and install [neo4j community edition](https://neo4j.com/download/).
 
@@ -44,7 +44,7 @@ You're now ready to get started with [data collection!](https://github.com/adapt
 ***
 
 
-#OSX
+# OSX
 
 1. Download and install [neo4j community edition](https://neo4j.com/download/).
 
