@@ -1,8 +1,7 @@
-## PowerShell Ingestor
+## SharpHound - The C# Ingestor
+BloodHound now includes a completely custom C# ingestor written from the ground up to support collection activities. Two options exist for using the ingestor, an executable and a PowerShell script. Both ingestors support the same set of options. The command to run the PowerShell version is Invoke-BloodHound. Like all PowerShell scripts, it must be run in a PowerShell runspace without execution policy restrictions. For more information on running PowerShell with execution policy bypassed, see [this blog post by NetSPI](https://blog.netspi.com/15-ways-to-bypass-the-powershell-execution-policy/).
 
-The PowerShell ingestor is at the heart of data collection for BloodHound. Like all PowerShell scripts, it must be run in a PowerShell runspace without execution policy restrictions. For more information on running PowerShell with execution policy bypassed, see [this blog post by NetSPI](https://blog.netspi.com/15-ways-to-bypass-the-powershell-execution-policy/).
-
-BloodHound includes a customized version of [PowerView](https://github.com/PowerShellMafia/PowerSploit/blob/038adce56ebe3a2daf81962517123d9969463cea/Recon/PowerView.ps1) that implements the functionality to collect the data needed by BloodHound. Additionally, ./PowerShell/BloodHound.ps1 implements a function to assist in data collection and export.
+For detailed information, including flags and new features, see the blog post [here](https://blog.cptjesus.com/posts/newbloodhoundingestor).
 
 **Invoke-BloodHound**
 
@@ -11,7 +10,7 @@ BloodHound includes a customized version of [PowerView](https://github.com/Power
 
 To export directly to the Neo4j REST API, use the -URI and -UserPass arguments.
 
-Cypher queries are built for each appropriate relationship to ingest, and the set of queries is 'batched' so '-Throttle X' queries are sent at a time in each batch request. All of the Cypher queries are jsonified using System.Web.Script.Serialization.javascriptSerializer. 
+Cypher queries are built for each appropriate relationship to ingest, and the set of queries is 'batched' so multiple queries are sent at a time in each batch request. All of the Cypher queries are jsonified using System.Web.Script.Serialization.JavascriptSerializer. 
 
 For user session data without a logon domain, by default the global catalog is used to attempt to deconflict what domain the user may be located in. If the user exists in more than one domain in the forest, a series of weights is used to modify the attack path likelihood. If you want to skip this global catalog deconfliction approach, specify the **-SkipGCDeconfliction** flag. 
 
