@@ -10,7 +10,7 @@
 ---
 
 1. [Intro](https://github.com/adaptivethreat/Bloodhound/wiki/Data-Collection-Intro)
-2. [PowerShell ingestor](https://github.com/adaptivethreat/Bloodhound/wiki/PowerShell-Ingestor)
+2. [PowerShell ingestor](https://github.com/adaptivethreat/Bloodhound/wiki/Data-Collector)
 3. [CSV ingestion](https://github.com/adaptivethreat/Bloodhound/wiki/CSV-Ingestion)
 4. [Ingestion through C2](https://github.com/adaptivethreat/BloodHound/wiki/Ingestion-using-Common-C2-Frameworks)
 
