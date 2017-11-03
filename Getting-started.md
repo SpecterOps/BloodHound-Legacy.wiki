@@ -24,6 +24,8 @@ You're now ready to get started with [data collection!](https://github.com/adapt
 
 # Linux
 
+For much better instructions on setting up BloodHound on Linux, see this blog post: [https://stealingthe.network/quick-guide-to-installing-bloodhound-in-kali-rolling/](https://stealingthe.network/quick-guide-to-installing-bloodhound-in-kali-rolling/)
+
 1. Download and install [neo4j community edition](https://neo4j.com/download/).
 
     Optional: [configure the REST API to accept remote connections](http://neo4j.com/docs/operations-manual/current/security/#security-server) if you plan to run neo4j and the PowerShell ingestor on different hosts.
