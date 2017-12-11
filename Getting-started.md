@@ -5,7 +5,7 @@ Getting started with BloodHound is very simple. Once complete, head over to the 
 
 # Windows
 
-1. Download and install [neo4j community edition](https://neo4j.com/download/).
+1. Download and install [neo4j community edition](https://neo4j.com/download/other-releases/#releases).
 
     Optional: [configure the REST API to accept remote connections](http://neo4j.com/docs/operations-manual/current/security/#security-server) if you plan to run neo4j and the PowerShell ingestor on different hosts.
 
