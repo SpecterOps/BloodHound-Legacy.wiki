@@ -19,7 +19,7 @@ This video demonstrates step-by-step the neo4j setup process: [https://youtu.be/
 
 6. CD into the bin directory, and install neo4j as a service by running `neo4j.bat install-service`
 
-7. Download/clone the BloodHound GitHub repo, then copy BloodHoundDB.graph db into the `data\databases` folder within the neo4j directory.
+7. Download/clone the BloodHound GitHub repo, then copy BloodHoundExampleDB.graphdb into the `data\databases` folder within the neo4j directory.
 
 8. In cmd.exe, go back up a directory then cd into the conf directory. Open neo4j.conf, and uncomment the line `#dbms.active_database=graph.db`. Change this line so it reads as `dbms.active_database=BloodHoundDB.graphdb`. Also uncomment the line `#dbms.allow_upgrade=true` so that it reads as `dbms.allow_upgrade=true`, then save this file.
 
