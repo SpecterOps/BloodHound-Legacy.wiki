@@ -11,8 +11,7 @@
 
 1. [Intro](https://github.com/adaptivethreat/Bloodhound/wiki/Data-Collection-Intro)
 2. [Data Collector](https://github.com/adaptivethreat/Bloodhound/wiki/Data-Collector)
-3. [CSV ingestion](https://github.com/adaptivethreat/Bloodhound/wiki/CSV-Ingestion)
-4. [Ingestion through C2](https://github.com/adaptivethreat/BloodHound/wiki/Ingestion-using-Common-C2-Frameworks)
+3. [JSON ingestion](https://github.com/adaptivethreat/Bloodhound/wiki/JSON-Ingestion)
 
 **Using the Interface**
 ---
@@ -29,4 +28,4 @@
 1. [Cypher query language](https://github.com/adaptivethreat/Bloodhound/wiki/Cypher-Query-Language)
 2. [BloodHound graph design](https://github.com/adaptivethreat/Bloodhound/wiki/BloodHound-Graph-Design)
 3. [neo4j REST API](https://github.com/adaptivethreat/Bloodhound/wiki/neo4j-REST-API)
-4. [BloodHound CSV format](https://github.com/adaptivethreat/Bloodhound/wiki/BloodHound-CSV-Format)
+4. [BloodHound JSON format](https://github.com/adaptivethreat/Bloodhound/wiki/BloodHound-JSON-Format)
