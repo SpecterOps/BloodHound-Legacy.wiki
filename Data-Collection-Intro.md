@@ -27,4 +27,4 @@ For more options, see [this great blog post](https://blog.netspi.com/15-ways-to-
 
 Data ingestion is done using the BloodHound interface. The interface supports uploading Zip files with data, as well as individual JSON files. 
 
-[JSON ingestion via the BloodHound interface](https://github.com/adaptivethreat/Bloodhound/wiki/JSON-Ingestion)
+[CSV ingestion via the BloodHound interface](https://github.com/adaptivethreat/Bloodhound/wiki/JSON-Ingestion)
