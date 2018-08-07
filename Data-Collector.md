@@ -27,7 +27,7 @@ For user session data without a logon domain, by default the global catalog is u
   * **ACL** - Performs collection of ACLs
   * **Container** - Performs collection of Containers
   * **DcOnly** - Performs collection using LDAP only. Includes Group, Trusts, ACL, ObjectProps, Container, and GPOLocalGroup.
-  * **All** - Performs all Collection Methods except GPOLocalGroup
+  * **All** - Performs all Collection Methods except GPOLocalGroup and LoggedOn
 * **SearchForest** - Search all the domains in the forest instead of just your current one
 * **Domain** - Search a particular domain. Uses your current domain if null (Default: null)
 * **Stealth** - Performs stealth collection methods. All stealth options are single threaded.
