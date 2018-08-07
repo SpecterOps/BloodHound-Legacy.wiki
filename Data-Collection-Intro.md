@@ -1,6 +1,6 @@
 # Data Collection Intro
 
-BloodHound requires three sets of information from an Active Directory environment in order to function:
+BloodHound requires three pieces of information from an Active Directory environment in order to function:
 
 1. Who is logged on where?
 2. Who has admin rights where?
@@ -9,9 +9,11 @@ BloodHound requires three sets of information from an Active Directory environme
 
 In most instances, collecting this information **does not require Administrator privileges**, and **does not require executing code on remote systems**. The PowerShell ingestor, based on [PowerView](https://github.com/PowerShellMafia/PowerSploit/blob/master/Recon/PowerView.ps1), makes data collection fast and simple. The ingestor is located in the BloodHound repo at /PowerShell/BloodHound.ps1.
 
+The collector collects many additional pieces of data which give further paths, as well as node properties for convenience.
+
 ***
 
-**PowerShell execution policy**
+**PowerShell Execution Policy**
 
 PowerShell by default will not allow execution of PowerShell scripts; however, bypassing this restriction is very simple in most instances. Typically you will be able to enter a PowerShell runspace without this restriction by running:
 
@@ -23,8 +25,6 @@ For more options, see [this great blog post](https://blog.netspi.com/15-ways-to-
 
 **Data Ingestion**
 
-We currently have two methods of ingesting data into BloodHound:
+Data ingestion is done using the BloodHound interface. The interface supports uploading Zip files with data, as well as individual JSON files. 
 
-[The PowerShell ingestor](https://github.com/adaptivethreat/Bloodhound/wiki/PowerShell-Ingestor)
-
-[CSV ingestion via the BloodHound interface](https://github.com/adaptivethreat/Bloodhound/wiki/CSV-Ingestion)
+[JSON ingestion via the BloodHound interface](https://github.com/adaptivethreat/Bloodhound/wiki/JSON-Ingestion)
