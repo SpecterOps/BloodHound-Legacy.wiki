@@ -21,6 +21,7 @@ For user session data without a logon domain, by default the global catalog is u
   * **DCOM** - Performs Distributed COM Users collection
   * **GPOLocalGroup** - Performs local admin collection using Group Policy Objects
   * **Session** - Performs session collection
+  * **ObjectProps** - Performs Object Properties collection for properties such as LastLogon or PwdLastSet
   * **ComputerOnly** - Performs local admin, RDP, DCOM and session collection
   * **LoggedOn** - Performs privileged session collection (requires admin rights on target systems)
   * **Trusts** - Performs domain trust enumeration
