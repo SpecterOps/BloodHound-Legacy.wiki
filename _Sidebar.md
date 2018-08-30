@@ -12,6 +12,7 @@
 1. [Intro](https://github.com/adaptivethreat/Bloodhound/wiki/Data-Collection-Intro)
 2. [Data Collector](https://github.com/adaptivethreat/Bloodhound/wiki/Data-Collector)
 3. [JSON ingestion](https://github.com/adaptivethreat/Bloodhound/wiki/JSON-Ingestion)
+4. [Python Data Collector](https://github.com/fox-it/BloodHound.py)
 
 **Using the Interface**
 ---
