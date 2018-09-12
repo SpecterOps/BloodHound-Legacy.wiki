@@ -7,7 +7,7 @@ BloodHound requires three pieces of information from an Active Directory environ
 3. What users and groups belong to what groups?
 4. (Optionally) What principals have control over other user and group objects?
 
-In most instances, collecting this information **does not require Administrator privileges**, and **does not require executing code on remote systems**. The PowerShell ingestor, based on [PowerView](https://github.com/PowerShellMafia/PowerSploit/blob/master/Recon/PowerView.ps1), makes data collection fast and simple. The ingestor is located in the BloodHound repo at /PowerShell/BloodHound.ps1.
+In most instances, collecting this information **does not require Administrator privileges**, and **does not require executing code on remote systems**. The PowerShell ingestor, based on [PowerView](https://github.com/PowerShellMafia/PowerSploit/blob/master/Recon/PowerView.ps1), makes data collection fast and simple. The ingestor is located in the BloodHound repo at /Ingestors/
 
 The collector collects many additional pieces of data which give further paths, as well as node properties for convenience.
 
@@ -27,4 +27,4 @@ For more options, see [this great blog post](https://blog.netspi.com/15-ways-to-
 
 Data ingestion is done using the BloodHound interface. The interface supports uploading Zip files with data, as well as individual JSON files. 
 
-[CSV ingestion via the BloodHound interface](https://github.com/adaptivethreat/Bloodhound/wiki/JSON-Ingestion)
+[JSON ingestion via the BloodHound interface](https://github.com/adaptivethreat/Bloodhound/wiki/JSON-Ingestion)
