@@ -6,7 +6,7 @@ For detailed information, including flags and new features, see the blog post [h
 **Invoke-BloodHound**
 
 ## Basic Usage
-**Invoke-BloodHound** executes collection options necessary to populate the backend BloodHound database. With no options specified, by default it will gather all unrolled group membership information, all reachable domain trust information, and will gather all session/local admin data on all computers it can reach from your current domain. All data will be exported to CSV files in the current directory. The **-JSONFolder C:\Temp\** parameter will modify the folder that the files are output to, and **-JSONPrefix domainX** will prepend the specified flag to the beginning of each output file. 
+**Invoke-BloodHound** executes collection options necessary to populate the backend BloodHound database. With no options specified, by default it will gather all unrolled group membership information, all reachable domain trust information, and will gather all session/local admin data on all computers it can reach from your current domain. All data will be exported to JSON files in the current directory. The **-JSONFolder C:\Temp\** parameter will modify the folder that the files are output to, and **-JSONPrefix domainX** will prepend the specified flag to the beginning of each output file. 
 
 For user session data without a logon domain, by default the global catalog is used to attempt to deconflict what domain the user may be located in. If the user exists in more than one domain in the forest, a series of weights is used to modify the attack path likelihood. If you want to skip this global catalog deconfliction approach, specify the **-SkipGCDeconfliction** flag. 
 
