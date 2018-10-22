@@ -1,4 +1,4 @@
-NOTE: As of BloodHound 2.0, CSV files are not supported. The current version of SharpHound exports JSON files, not CSV files. See this page for more information on ingesting JSON files into the BloodHound database: [https://github.com/BloodHoundAD/BloodHound/wiki/JSON-Ingestion](https://github.com/BloodHoundAD/BloodHound/wiki/JSON-Ingestion)
+### **NOTE: As of BloodHound 2.0, CSV files are not supported. The current version of SharpHound exports JSON files, not CSV files. See this page for more information on ingesting JSON files into the BloodHound database: [https://github.com/BloodHoundAD/BloodHound/wiki/JSON-Ingestion](https://github.com/BloodHoundAD/BloodHound/wiki/JSON-Ingestion)**
 
 If the results from **Get-BloodHoundData** are exported to CSV files with **Export-BloodHoundCSV**, the custom PSObjects returned are correlated and four separate CSV file types/formats are written to disk.
 
