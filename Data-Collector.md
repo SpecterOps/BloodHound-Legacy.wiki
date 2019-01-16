@@ -16,7 +16,7 @@ For user session data without a logon domain, by default the global catalog is u
 * **CollectionMethod** - The collection method to use. This parameter accepts a comma separated list of values. Has the following potential values (Default: Default):
   * **Default** - Performs group membership collection, domain trust collection, local admin collection, and session collection
   * **Group** - Performs group membership collection
-  * **LocalAdmin** - Performs local admin collection
+  * **LocalGroup** - Performs local admin collection
   * **RDP** - Performs Remote Desktop Users collection
   * **DCOM** - Performs Distributed COM Users collection
   * **GPOLocalGroup** - Performs local admin collection using Group Policy Objects
