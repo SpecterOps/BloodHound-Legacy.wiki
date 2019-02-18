@@ -1,4 +1,4 @@
-Getting started with BloodHound is very simple. Once complete, head over to the [Data Collection](https://github.com/adaptivethreat/Bloodhound/wiki/Getting-started) section to start collecting data, or check out the included database using BloodHound.
+Getting started with BloodHound is very simple. Once complete, head over to the [Data Collection](https://github.com/BloodHoundAD/BloodHound/wiki/Data-Collection-Intro) section to start collecting data, or check out the included database using BloodHound.
 
 ***
 
