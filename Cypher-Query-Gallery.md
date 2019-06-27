@@ -1,3 +1,5 @@
+Looking for more help with cypher? Join #cypher_queries in the [BloodHound Slack](https://bloodhoundgang.herokuapp.com/).
+
 # Basic
 Find all Windows 7 computers
 
