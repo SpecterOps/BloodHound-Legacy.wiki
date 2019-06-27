@@ -35,3 +35,4 @@
 ---
 
 1. [BloodHound Gallery](https://github.com/BloodHoundAD/BloodHound/wiki/BloodHound-Gallery)
+2. [Cypher Query Gallery](https://github.com/BloodHoundAD/BloodHound/wiki/Cypher-Query-Gallery)
