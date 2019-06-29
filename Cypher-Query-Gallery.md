@@ -81,7 +81,7 @@ Find any computer that is NOT a domain controller that is trusted to perform unc
     RETURN c2.name,c2.operatingsystem
     ORDER BY c2.name ASC
 
-Find every instance of a computer account having local admin rights on other computers. Return in descending order of the number of computers the computer account has local admin rights on.
+Find every instance of a computer account having local admin rights on other computers. Return in descending order of the number of computers the computer account has local admin rights on. _Neo4j web console only._
 
     MATCH (c1:Computer)
     OPTIONAL MATCH (c1)-[:AdminTo]->(c2:Computer)
