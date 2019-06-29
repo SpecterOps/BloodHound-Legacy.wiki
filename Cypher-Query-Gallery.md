@@ -4,7 +4,7 @@ Looking for more help with cypher? Join #cypher_queries in the [BloodHound Slack
 Find all Windows 7 computers
 
     MATCH (c:Computer)
-    WHERE toUpper(c.operatingsystem) CONTAINS "Windows 7"
+    WHERE toUpper(c.operatingsystem) CONTAINS "WINDOWS 7"
     RETURN c
 
 Find every user object where the "userpassword" attribute is populated. _Neo4j web console only._
