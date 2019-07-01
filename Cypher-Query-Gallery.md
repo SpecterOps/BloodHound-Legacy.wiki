@@ -71,6 +71,14 @@ Return each OU in the database that contains a Windows Server computer. Return r
     RETURN o.name,c.name,c.operatingsystem
 
 # Advanced
+Find users who are not marked as "Sensitive and Cannot Be Delegated" that have Administrative access to a computer, and where those users have sessions on servers with Unconstrained Delegation enabled. _Neo4j web console only._ Author: [@NotMedic](https://twitter.com/NotMedic)
+
+    MATCH (u:User {sensitive:false})-[:MemberOf*1..]->(:Group)-[:AdminTo]->(c1:Computer)
+    WITH u,c1
+    MATCH (c2:Computer {unconstraineddelegation:true})-[:HasSession]->(u)
+    RETURN u.name AS user,c1.name AS AdminTo,c2.name AS TicketLocation
+    ORDER BY user ASC
+
 Find any computer that is NOT a domain controller that is trusted to perform unconstrained delegation. _Neo4j web console only._
 
     MATCH (c1:Computer)-[:MemberOf*1..]->(g:Group)
