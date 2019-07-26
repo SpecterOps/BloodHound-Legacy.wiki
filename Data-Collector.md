@@ -36,6 +36,7 @@ For user session data without a logon domain, by default the global catalog is u
 * **ExcludeDc** - Excludes domain controllers from enumeration (avoids Microsoft ATA flags :) )
 * **ComputerFile** - Specify a file to load computer names/IPs from
 * **OU** - Specify which OU to enumerate
+* **LdapFilter** - Add an LDAP filter to search queries to limit searches
 
 ### Connection Options
 * **DomainController** - Specify which Domain Controller to connect to (Default: null)
