@@ -6,7 +6,7 @@
     `npm install -g electron-packager`
 3. Clone the BloodHound GitHub repo.
 
-    `git clone https://github.com/adaptivethreat/Bloodhound`
+    `git clone https://github.com/BloodHoundAD/Bloodhound`
 4. From the root BloodHound directory, run 'npm install'
 
     `npm install`
@@ -25,7 +25,7 @@
     `sudo npm install -g electron-packager`
 3. Clone the BloodHound GitHub repo.
 
-    `git clone https://github.com/adaptivethreat/Bloodhound`
+    `git clone https://github.com/BloodHoundAD/Bloodhound`
 4. From the root BloodHound directory, run 'npm install'
 
     `npm install`
@@ -43,7 +43,7 @@
     `sudo npm install -g electron-packager`
 3. Clone the BloodHound GitHub repo.
 
-    `git clone https://github.com/adaptivethreat/Bloodhound`
+    `git clone https://github.com/BloodHoundAD/Bloodhound`
 4. From the root BloodHound directory, run 'npm install'
 
     `sudo npm install`
