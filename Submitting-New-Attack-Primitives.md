@@ -22,7 +22,7 @@ Gathering that data should also be relatively simple, programmatically. If there
 
 ## Guideline 3: A Proven POC
 
-Many attacks sound great in theory. Then you start to go through the process of actually executing the attack, and start running into road blocks. Any new attack primitive we had to BloodHound *must* have a corresponding public abuse capability to accompany it. Imagine if BloodHound presented you with a theoretical attack path instead of a practical, reliable attack path. Unreliable attack primitives make for unreliable attack paths. Unreliable attack paths make for an unreliable tool. We don't want to produce an unreliable tool.
+Many attacks sound great in theory. Then you start to go through the process of actually executing the attack, and start running into road blocks. Any new attack primitive we add to BloodHound *must* have a corresponding public abuse capability to accompany it. Imagine if BloodHound presented you with a theoretical attack path instead of a practical, reliable attack path. Unreliable attack primitives make for unreliable attack paths. Unreliable attack paths make for an unreliable tool. We don't want to produce an unreliable tool.
 
 Your abuse POC should be tested on several modern, currently-supported versions of Windows. If your attack only works from a Windows 2016 system, and only against a Windows 10 system, do better. Make your attack work from any current version of Windows against any current version of Windows.
 
