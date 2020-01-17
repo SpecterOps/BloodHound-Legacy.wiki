@@ -1,5 +1,7 @@
 Getting started with BloodHound is very simple. Once complete, head over to the [Data Collection](https://github.com/BloodHoundAD/BloodHound/wiki/Data-Collection-Intro) section to start collecting data, or check out the included database using BloodHound.
 
+**Note: BloodHound is currently only compatible with Neo4j 3.x, please use Neo4j 3.x as we work on fixing compatibility with Neo4j 4.0. To get Neo4j 3.x, go to https://neo4j.com/download-center/#community and scroll down to "Neo4j Community Edition 3.5.14"**
+
 ***
 
 
