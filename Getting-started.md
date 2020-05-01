@@ -1,3 +1,5 @@
+# This wiki is deprecated and will be removed on May 29th. For the most up-to-date documentation, see the [BloodHound ReadTheDocs.](https://bloodhound.readthedocs.io/en/latest/index.html)
+
 Getting started with BloodHound is very simple. Once complete, head over to the [Data Collection](https://github.com/BloodHoundAD/BloodHound/wiki/Data-Collection-Intro) section to start collecting data, or check out the included database using BloodHound.
 
 ***
