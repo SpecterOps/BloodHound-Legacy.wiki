@@ -1,3 +1,5 @@
+# This wiki is deprecated and will be removed on May 29th. For the most up-to-date documentation, see the [BloodHound ReadTheDocs.](https://bloodhound.readthedocs.io/en/latest/index.html)
+
 # All Platforms
 
 1. [Install Node.js.](https://nodejs.org/en/)
