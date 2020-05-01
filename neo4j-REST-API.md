@@ -1,3 +1,5 @@
+# This wiki is deprecated and will be removed on May 29th. For the most up-to-date documentation, see the [BloodHound ReadTheDocs.](https://bloodhound.readthedocs.io/en/latest/index.html)
+
 Neo4j has a RESTful API that can be used to query or modify BloodHound graph. The API supports transactional statements. 
 
 By default, the endpoint is located at http://localhost:7474/db/data/transaction/commit
