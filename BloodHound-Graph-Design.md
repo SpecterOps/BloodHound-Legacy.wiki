@@ -1,3 +1,5 @@
+# This wiki is deprecated and will be removed on May 29th. For the most up-to-date documentation, see the [BloodHound ReadTheDocs.](https://bloodhound.readthedocs.io/en/latest/index.html)
+
 BloodHound operates with a graph database, using graph theory. This is a visual guide to the design of the graph:
 
 ![BloodHound Graph Design](graph-schema.png)
