@@ -1,3 +1,5 @@
+# This wiki is deprecated and will be removed on May 29th. For the most up-to-date documentation, see the [BloodHound ReadTheDocs.](https://bloodhound.readthedocs.io/en/latest/index.html)
+
 Pathfinding in BloodHound works similarly to how it works in your favorite maps software. Click on the road icon, and the 'Target Node' text box will pop down.
 
 ![BloodHound Pathfinding](pathfinding.png)
