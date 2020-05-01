@@ -1,3 +1,5 @@
+# This wiki is deprecated and will be removed on May 29th. For the most up-to-date documentation, see the [BloodHound ReadTheDocs.](https://bloodhound.readthedocs.io/en/latest/index.html)
+
 Clicking on a user node will populate the **Node Info** tab with information about that user:
 
 ![BloodHound User Node Information](http://i.imgur.com/deqNrw5.png)
