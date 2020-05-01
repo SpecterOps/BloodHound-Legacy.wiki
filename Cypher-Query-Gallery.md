@@ -1,3 +1,5 @@
+# This wiki is deprecated and will be removed on May 29th. For the most up-to-date documentation, see the [BloodHound ReadTheDocs.](https://bloodhound.readthedocs.io/en/latest/index.html)
+
 Looking for more help with cypher? Join #cypher_queries in the [BloodHound Slack](https://bloodhoundgang.herokuapp.com/).
 
 # Basic
