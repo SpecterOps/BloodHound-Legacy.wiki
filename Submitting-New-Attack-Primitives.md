@@ -1,3 +1,5 @@
+# This wiki is deprecated and will be removed on May 29th. For the most up-to-date documentation, see the [BloodHound ReadTheDocs.](https://bloodhound.readthedocs.io/en/latest/index.html)
+
 # Submitting New Attack Primitives
 
 Have an idea for a new attack to add to the BloodHound project? Great! We're always looking for new edges or object properties we can add to make BloodHound even more complete for finding possible attack paths in Active Directory. The below guidelines are what we use to assess whether a new attack can be added to the project. Does your idea meet some or all of these guidelines? If so, hit us up in the BloodHound Slack and let us know!
